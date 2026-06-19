@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>JSTACK - Search Jobs</title>
+        <link rel="stylesheet" href="style.css">
+        <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    </head>
+
+    <body>
+
+        <!--HEADER SECTION-->
+        <header>
+            <div id="navbar">
+                <a href="index.html"><img
+                class="logo" src="logo.jpeg"></a>
+
+                <ul id="menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="/jobs/job.html">Browse Jobs</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <button id="w-btn">Join</button>
+                </ul>
+
+                <i  id="bar" class='bx bx-menu' ></i>
+            </div>
+        </header>
+
+        <!--CONTACT-->
+        <section class="contact obj-width sec-space extra-space">
+            <div class="contact-img">
+                <h2>Get in touch</h2>
+                <p>Most viewed and all-time top-selling services</p>
+                <img src="contacts.png" alt=>
+            </div>
+
+            <form id="contact-form" method="POST"
+            action="send_email.php">
+                <label for="name">Name:</label>
+                <input type="text" name="name" id="name" autocomplete="off" required/>
+
+                <label for="email">Email:</label>
+                <input type="email" name="email" id="email" autocomplete="off" required/>
+
+                <label for="message">Message:</label>
+                <input type="message" name="name" id="message" rows="5" required/>
+
+                <input type="submit" id="g-btn"
+                value="Submit"/>
+        </form>
+        </section>
+
+        <!--FOOTER SECTION-->
+        <footer class="footer">
+            <div class="obj-width">
+                <div class="top">
+                    <div>
+                        <img class="logo"
+                        src="logo.jpeg" alt="">
+                        <p>Search your desired jobs.</p>
+                    </div>
+                    <div>
+                        <a href="#"><i class='bx bxl-facebook-square'></i></a>
+                        <a href="#"><i class='bx bxl-instagram'></i></a>
+                        <a href="#"><i class='bx bxl-twitter'></i></a>
+                    </div>
+                    </div>
+                    <div class="bottom">
+                        <div>
+                            <h3>Project</h3>
+                            <a href="#">Changelog</a> 
+                            <a href="#">Status</a> 
+                            <a href="#">Licence</a> 
+                            <a href="#">All Version</a> 
+                        </div>
+
+                        <div>
+                            <h3>Community</h3>
+                            <a href="#">Github</a> 
+                            <a href="#">Issues</a> 
+                            <a href="#">Project</a> 
+                            <a href="#">Twitters</a> 
+                        </div>
+
+                        <div>
+                            <h3>Help</h3>
+                            <a href="#">Support</a> 
+                            <a href="#">Troubleshooting</a> 
+                            <a href="#">Contact Us</a> 
+                        </div>
+
+                        <div>
+                            <h3>Others</h3>
+                            <a href="#">Terms of Service</a> 
+                            <a href="#">Privacy policy</a> 
+                            <a href="#">Licence</a> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+        <script src="opensource.js"></script>
+
+        <script>
+        document.querySelector("form").addEventListener("submit", (e) => {
+            e.preventDefault();
+            alert("Message sent successfully!");
+        });
+</script>
+        </script>
+    </body>
+</html>
